@@ -3,3 +3,13 @@ __pycache__/
 .venv/
 venv/
 .env
+# Django database
+db.sqlite3
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
