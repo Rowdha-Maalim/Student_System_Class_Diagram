@@ -1,0 +1,5 @@
+ID: 6
+Student ID: ST003
+Name: Sam
+Email: sam@example.com
+--------------------
