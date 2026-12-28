@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <!-- Connect CSS -->
+    {% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Student System</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Students</a>
+                <a href="#">Courses</a>
+                <a href="#">Grades</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header>
+                <h1>Student Dashboard</h1>
+                <p>Welcome to the Student Management System</p>
+            </header>
+
+            <!-- Dashboard Cards -->
+            <section class="dashboard-cards">
+
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Courses</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Average Grade</h3>
+                    <p>0</p>
+                </div>
+
+            </section>
+
+            <!-- Add Student Form -->
+            <section class="student-form">
+                <h2>Student Information</h2>
+
+                <form id="studentForm">
+
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId"
+                        placeholder="Enter student ID" required>
+
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter full name" required>
+
+                    <label for="studentEmail">Email</label>
+                    <input type="email" id="studentEmail"
+                        placeholder="Enter email address" required>
+
+                    <button type="submit">Add Student</button>
+                    <button type="reset">Clear</button>
+
+                </form>
+            </section>
+
+            <!-- Student Records -->
+            <section class="student-records">
+                <h2>Student Records</h2>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search students...">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>
